@@ -8,6 +8,7 @@ All notable changes to this project are documented here. Format follows Keep a C
 - `npm start`, `main` and the `jira-dc-mcp` bin pointed at `dist/index.js`. The build writes `dist/src/index.js`, so all three failed. They now point at the built file.
 - README and `.env.example` named a tool that doesn't exist (`jira_write_create_issue`). The tool is `jira_write_issue`.
 - The clone URL in the README used the repository's old owner.
+- `npm test` failed on Node 20, the stated minimum, because the quoted glob needs Node 21 or later. The shell now expands it.
 
 ### Added
 - GitHub Actions workflow that builds and runs the test suite on every push.
