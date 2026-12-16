@@ -2,6 +2,17 @@
 
 All notable changes to this project are documented here. Format follows Keep a Changelog; versions follow SemVer. Pre-1.0, minor versions may break.
 
+## [0.2.4] - 2026-12-16
+
+### Fixed
+- `npm start`, `main` and the `jira-dc-mcp` bin pointed at `dist/index.js`. The build writes `dist/src/index.js`, so all three failed. They now point at the built file.
+- README and `.env.example` named a tool that doesn't exist (`jira_write_create_issue`). The tool is `jira_write_issue`.
+- The clone URL in the README used the repository's old owner.
+
+### Added
+- GitHub Actions workflow that builds and runs the test suite on every push.
+- Example `jira_get_release_health` response in the README.
+
 ## [0.2.3] - 2026-09-13
 
 ### Changed
